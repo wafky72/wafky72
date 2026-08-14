@@ -1,10 +1,10 @@
 # Senior Full Stack AI Engineer
 
-### AI Agent | RAG Chatbot | SaaS | Data Engineering | Prompt Engineering | Gen AI | AI Voice Agent | E-commerce | Shopify | Elementor
+### AI Agent | RAG Chatbot | SaaS | Data Engineering | Prompt Engineering | Gen AI | AI Voice Agent | E-commerce | Shopify | WooCommerce | Elementor | Wix
 
 Senior Full Stack AI Engineer with **15+ years of professional experience** building scalable, production-ready web applications, AI-powered products, SaaS platforms, and intelligent automation systems.
 
-I specialize in combining **AI, software engineering, and data engineering** to transform complex business requirements into reliable, scalable products—from initial architecture and UI development to AI integration, deployment, and production optimization.
+I specialize in combining **AI, software engineering, and data engineering** to transform complex business requirements into reliable, scalable products from initial architecture and UI development to AI integration, deployment, and production optimization.
 
 ## 🤖 AI & Generative AI
 
