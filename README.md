@@ -63,14 +63,3 @@ I build complete SaaS products including:
 - WooCommerce
 - Payment Gateway Integration
 
-
-
-## 🚀 What I Do
-
-I can take a product from:
-
-**Idea → Architecture → UI/UX → Development → AI Integration → Testing → Cloud Deployment → Production**
-
-My focus is on building software that is not only functional, but also **scalable, maintainable, secure, and production-ready**.
-
----
